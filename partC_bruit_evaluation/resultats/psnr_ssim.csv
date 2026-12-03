@@ -1,0 +1,45 @@
+bruit,filtre,k,mse,psnr,ssim
+Gaussien,Image bruitée,0,373.39,22.41,0.3843
+Gaussien,Moyenneur,3,138.68,26.71,0.6521
+Gaussien,Moyenneur,5,223.47,24.64,0.6792
+Gaussien,Moyenneur,7,300.69,23.35,0.6577
+Gaussien,Moyenneur,9,357.43,22.60,0.6346
+Gaussien,Moyenneur,11,407.92,22.03,0.6138
+Gaussien,Moyenneur,13,456.76,21.53,0.5955
+Gaussien,Moyenneur,15,503.00,21.12,0.5813
+Gaussien,Gaussien,3,342.54,22.78,0.3966
+Gaussien,Gaussien,5,115.26,27.51,0.6284
+Gaussien,Gaussien,7,130.22,26.98,0.7047
+Gaussien,Gaussien,9,168.19,25.87,0.7211
+Gaussien,Gaussien,11,207.88,24.95,0.7160
+Gaussien,Gaussien,13,245.01,24.24,0.7026
+Gaussien,Gaussien,15,279.18,23.67,0.6869
+Gaussien,Médian,3,137.89,26.74,0.5950
+Gaussien,Médian,5,196.58,25.20,0.6572
+Gaussien,Médian,7,263.15,23.93,0.6634
+Gaussien,Médian,9,303.49,23.31,0.6603
+Gaussien,Médian,11,339.97,22.82,0.6496
+Gaussien,Médian,13,375.65,22.38,0.6389
+Gaussien,Médian,15,410.58,22.00,0.6296
+Poivre et sel,Image bruitée,0,2123.71,14.86,0.2083
+Poivre et sel,Moyenneur,3,384.68,22.28,0.3950
+Poivre et sel,Moyenneur,5,348.30,22.71,0.4886
+Poivre et sel,Moyenneur,7,392.63,22.19,0.5383
+Poivre et sel,Moyenneur,9,437.05,21.73,0.5608
+Poivre et sel,Moyenneur,11,481.84,21.30,0.5654
+Poivre et sel,Moyenneur,13,527.39,20.91,0.5609
+Poivre et sel,Moyenneur,15,572.15,20.56,0.5551
+Poivre et sel,Gaussien,3,1951.34,15.23,0.2156
+Poivre et sel,Gaussien,5,492.78,21.20,0.3635
+Poivre et sel,Gaussien,7,324.42,23.02,0.4551
+Poivre et sel,Gaussien,9,303.50,23.31,0.5177
+Poivre et sel,Gaussien,11,316.23,23.13,0.5602
+Poivre et sel,Gaussien,13,339.08,22.83,0.5864
+Poivre et sel,Gaussien,15,364.95,22.51,0.6007
+Poivre et sel,Médian,3,80.73,29.06,0.8688
+Poivre et sel,Médian,5,180.17,25.57,0.7829
+Poivre et sel,Médian,7,254.55,24.07,0.7328
+Poivre et sel,Médian,9,296.57,23.41,0.7058
+Poivre et sel,Médian,11,334.51,22.89,0.6863
+Poivre et sel,Médian,13,371.49,22.43,0.6709
+Poivre et sel,Médian,15,410.61,22.00,0.6588

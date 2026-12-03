@@ -1,0 +1,58 @@
+Gaussien       Moyenneur  k= 3  PSNR=26.71  SSIM=0.652
+Gaussien       Moyenneur  k= 5  PSNR=24.64  SSIM=0.679
+Gaussien       Moyenneur  k= 7  PSNR=23.35  SSIM=0.658
+Gaussien       Moyenneur  k= 9  PSNR=22.60  SSIM=0.635
+Gaussien       Moyenneur  k=11  PSNR=22.03  SSIM=0.614
+Gaussien       Moyenneur  k=13  PSNR=21.53  SSIM=0.595
+Gaussien       Moyenneur  k=15  PSNR=21.12  SSIM=0.581
+Gaussien       Gaussien   k= 3  PSNR=22.78  SSIM=0.397
+Gaussien       Gaussien   k= 5  PSNR=27.51  SSIM=0.628
+Gaussien       Gaussien   k= 7  PSNR=26.98  SSIM=0.705
+Gaussien       Gaussien   k= 9  PSNR=25.87  SSIM=0.721
+Gaussien       Gaussien   k=11  PSNR=24.95  SSIM=0.716
+Gaussien       Gaussien   k=13  PSNR=24.24  SSIM=0.703
+Gaussien       Gaussien   k=15  PSNR=23.67  SSIM=0.687
+Gaussien       Médian     k= 3  PSNR=26.74  SSIM=0.595
+Gaussien       Médian     k= 5  PSNR=25.20  SSIM=0.657
+Gaussien       Médian     k= 7  PSNR=23.93  SSIM=0.663
+Gaussien       Médian     k= 9  PSNR=23.31  SSIM=0.660
+Gaussien       Médian     k=11  PSNR=22.82  SSIM=0.650
+Gaussien       Médian     k=13  PSNR=22.38  SSIM=0.639
+Gaussien       Médian     k=15  PSNR=22.00  SSIM=0.630
+Poivre et sel  Moyenneur  k= 3  PSNR=22.28  SSIM=0.395
+Poivre et sel  Moyenneur  k= 5  PSNR=22.71  SSIM=0.489
+Poivre et sel  Moyenneur  k= 7  PSNR=22.19  SSIM=0.538
+Poivre et sel  Moyenneur  k= 9  PSNR=21.73  SSIM=0.561
+Poivre et sel  Moyenneur  k=11  PSNR=21.30  SSIM=0.565
+Poivre et sel  Moyenneur  k=13  PSNR=20.91  SSIM=0.561
+Poivre et sel  Moyenneur  k=15  PSNR=20.56  SSIM=0.555
+Poivre et sel  Gaussien   k= 3  PSNR=15.23  SSIM=0.216
+Poivre et sel  Gaussien   k= 5  PSNR=21.20  SSIM=0.364
+Poivre et sel  Gaussien   k= 7  PSNR=23.02  SSIM=0.455
+Poivre et sel  Gaussien   k= 9  PSNR=23.31  SSIM=0.518
+Poivre et sel  Gaussien   k=11  PSNR=23.13  SSIM=0.560
+Poivre et sel  Gaussien   k=13  PSNR=22.83  SSIM=0.586
+Poivre et sel  Gaussien   k=15  PSNR=22.51  SSIM=0.601
+Poivre et sel  Médian     k= 3  PSNR=29.06  SSIM=0.869
+Poivre et sel  Médian     k= 5  PSNR=25.57  SSIM=0.783
+Poivre et sel  Médian     k= 7  PSNR=24.07  SSIM=0.733
+Poivre et sel  Médian     k= 9  PSNR=23.41  SSIM=0.706
+Poivre et sel  Médian     k=11  PSNR=22.89  SSIM=0.686
+Poivre et sel  Médian     k=13  PSNR=22.43  SSIM=0.671
+Poivre et sel  Médian     k=15  PSNR=22.00  SSIM=0.659
+k= 3  boucles 2D=0.105s 1D+1D=0.202s | vec 2D=0.49ms 1D+1D=0.53ms | ecart=8.5e-14
+k= 5  boucles 2D=0.105s 1D+1D=0.200s | vec 2D=1.11ms 1D+1D=0.59ms | ecart=1.1e-13
+k= 7  boucles 2D=0.107s 1D+1D=0.205s | vec 2D=2.22ms 1D+1D=0.78ms | ecart=1.1e-13
+k= 9  boucles 2D=0.111s 1D+1D=0.203s | vec 2D=3.22ms 1D+1D=0.87ms | ecart=1.1e-13
+k=11  boucles 2D=0.112s 1D+1D=0.201s | vec 2D=4.87ms 1D+1D=1.09ms | ecart=1.4e-13
+k=15  boucles 2D=0.121s 1D+1D=0.201s | vec 2D=8.70ms 1D+1D=1.22ms | ecart=1.7e-13
+
+=== MEILLEURS RÉGLAGES ===
+Gaussien       Moyenneur  k*= 3  PSNR=26.71 dB  SSIM=0.652
+Gaussien       Gaussien   k*= 5  PSNR=27.51 dB  SSIM=0.628
+Gaussien       Médian     k*= 3  PSNR=26.74 dB  SSIM=0.595
+Poivre et sel  Moyenneur  k*= 5  PSNR=22.71 dB  SSIM=0.489
+Poivre et sel  Gaussien   k*= 9  PSNR=23.31 dB  SSIM=0.518
+Poivre et sel  Médian     k*= 3  PSNR=29.06 dB  SSIM=0.869
+
+Fait. Figures dans figures/, tableaux dans resultats/.
